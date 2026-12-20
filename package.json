@@ -22,7 +22,7 @@
     "expo-web-browser": "~57.0.3",
     "jwt-decode": "^4.0.0",
     "leaflet": "^1.9.4",
-    "lucide-react-native": "^1.70.0",
+    "lucide-react-native": "^1.94.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-native": "0.86.3",
